@@ -16,7 +16,7 @@ Open **http://127.0.0.1:8020/app/**. On the first run, setup creates one private
 
 The browser workspace keeps data in `.web-data`, separately from desktop/demo databases. Setup is repeatable and does not overwrite existing records or passwords. **AI connection** lets a local workspace administrator configure Gemini privately. Hosted deployments use environment configuration. The app works without an AI key for catalog, saved reviews, planning, outcomes, and reports.
 
-This setup is local and binds only to loopback. Invitation flows can be tested on this computer; other computers need a shared host to use the same database. Hosting is deferred by the user's choice. PostgreSQL/HTTPS scaffolding remains under `deploy`; live PostgreSQL acceptance has not been completed in this update.
+This launcher binds only to loopback and keeps a separate local database. The shared Render deployment is available at [CCSE Conference Workspace](https://ccse-conference-workspace.onrender.com/app/); users need their own invited accounts. Production setup is documented in [the free hosting guide](deploy/FREE_HOSTING.md). A local checkout does not automatically update that website.
 
 For frontend development, use Node.js 24 and run `npm ci --ignore-scripts`, `npm test`, and `npm run build` in `client`. Built React assets are included for browser users. The existing packaged Windows release described below is the separate 0.3.1 desktop build, not a packaged version of this web update.
 
@@ -32,6 +32,22 @@ For frontend development, use Node.js 24 and run `npm ci --ignore-scripts`, `npm
 Workspace administrators do not automatically receive Django system-admin access. Users cannot disable or demote their own account through People & access. Root/staff accounts remain protected. Invitation links expire after three days and may be revoked. They are not automatically emailed.
 
 KSU gold uses `#FFC629` with black, following the university's [color guidelines](https://campus.kennesaw.edu/offices-services/stratcomm/branding/logo-color-guidelines/color-guidelines.php). Additional palettes are user appearance preferences. The embedded evidence review and legacy edit forms inherit the active theme.
+
+## Handoff and data review
+
+Start with [User, administrator and hosting handoff](docs/OPERATIONS.md), [requirements status](docs/REQUIREMENTS_STATUS.md) and the [database/schema guide](docs/DATABASE.md). The [December 1 data review](docs/DATA_REVIEW.md) covers all 35 CAC workbook rows: 31 have primary-source support for dates/location and four need clarification. The dated manifest preserves original values and subsequent staff edits; it does not automatically grant new human verification. Conference profiles display the review scope and source notes. Public source data is separate from private accounts, databases and presentation scripts.
+
+## Selection, alerts, and calendars
+
+The supplied Criteria and Functional Requirements document defines six weighted categories (30%, 15%, 20%, 15%, 10%, 10%) and ratings from **0 to 4**. `configure_selection_framework` installs this framework for CAC and CDSA when a center has no existing criteria; existing configurations are preserved for administrator review. Approval follows Jacob's November 2 confirmation of Robin's decisions. Scores require all active, approved criteria to be rated. Migration 0009 maps existing 1–5 ratings to 0–4 by subtracting one.
+
+In-app deadline alerts renew at the 7-day, 1-day, and day-of stages, with overdue escalation visible to coordinators. Approved changes to previously verified dates, venues, deadlines, or registration fees create change alerts. These alerts refresh while the app is open; they do not send email.
+
+**Deadlines → Calendar export** downloads a personal (assigned plans) or department calendar, optionally filtered by center. The `.ics` file includes upcoming conferences, published deadlines with 7-day/1-day/day-of reminder requests, and open follow-ups. Import it into Outlook or another calendar; reminder handling depends on that client. This is a dated export, not a live subscription—export again after changes. Deadline CSV includes countdowns and source timezone information. All-day reminders retain source cutoff details rather than inventing timezone conversions.
+
+**Discover sources** lets contributors inspect matching links from one public source page within exact allowed domains (at most ten results). Results are unverified leads; selecting one opens the existing extraction and human-review workflow. This feature does not crawl indefinitely or automatically add conferences.
+
+Email delivery and scheduled reporting remain disabled on the shared site until a provider is configured. See [requirements and acceptance status](docs/REQUIREMENTS_STATUS.md) for remaining deliverables and validation limits.
 
 ## Existing desktop demo
 

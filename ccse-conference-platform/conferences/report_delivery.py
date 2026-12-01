@@ -24,6 +24,8 @@ def send_due_reports():
                 settings.DEFAULT_FROM_EMAIL, [subscription.email],
                 headers={'IdempotencyKey': f'ccse-weekly-{subscription.pk}-{period}'})
             email.attach('conference-planning-outcomes.csv', planning_csv(), 'text/csv')
+            from .calendar_views import deadline_csv
+            email.attach('conference-deadlines.csv', deadline_csv(), 'text/csv')
             if email.send(fail_silently=False) != 1:
                 raise ValueError('Email was not accepted; the report was not marked sent.')
             delivery.sent_at = timezone.now()

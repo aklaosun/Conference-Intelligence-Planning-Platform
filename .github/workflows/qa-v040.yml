@@ -1,8 +1,10 @@
-name: Version 0.4.0 QA verification
+name: Application verification
 on:
   push:
     branches:
       - feature/shared-web-20261106-191806
+      - main
+      - 'codex/**'
   pull_request:
     branches:
       - main
@@ -41,3 +43,61 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
       - run: npm run build
+  postgres-and-container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: ccse_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      CCSE_DB_NAME: ccse_ci
+      CCSE_DB_USER: postgres
+      CCSE_DB_PASSWORD: postgres
+      CCSE_DB_HOST: 127.0.0.1
+      CCSE_DB_PORT: '5432'
+      DJANGO_SETTINGS_MODULE: ccse_platform.settings
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements-production.lock.txt
+      - name: PostgreSQL regression and migration tests
+        run: python ccse-conference-platform/manage.py test conferences --noinput
+      - name: Build the deployment image
+        run: docker build --tag ccse-ci .
+      - name: Start the image against an empty PostgreSQL database
+        run: |
+          docker run --detach --name ccse-ci --network host \
+            --env DJANGO_SECRET_KEY=ci-only-signing-key-for-isolated-tests-0000000000000000000000000000 \
+            --env PUBLIC_BASE_URL=https://ci.example.org \
+            --env DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:5432/ccse_ci \
+            --env DATABASE_SSL_REQUIRE=0 --env DJANGO_TRUST_PROXY=1 \
+            --env SEED_REAL_CATALOG=1 --env BOOTSTRAP_ADMIN_EMAIL=ci@example.org \
+            --env BOOTSTRAP_ADMIN_PASSWORD=Isolated-CI-Owner-Password-2749! \
+            --env WEB_CONCURRENCY=1 ccse-ci
+          curl --fail --silent --show-error --retry 25 --retry-connrefused \
+            --retry-delay 3 --max-time 10 --header 'Host: ci.example.org' \
+            http://127.0.0.1:8000/health/
+      - name: Check seeded data and repeatable initialization
+        run: |
+          docker exec ccse-ci python manage.py initialize_shared
+          docker exec ccse-ci python manage.py apply_catalog_review
+          docker exec ccse-ci python manage.py shell -c "from conferences.models import Conference,Center; from django.contrib.auth.models import User; assert Conference.objects.count()==35; assert Conference.objects.filter(centers__code='CAC').count()==35; assert User.objects.filter(is_superuser=True,is_active=True).count()==1; assert Center.objects.count()==3; from conferences.models import ConferenceEdition; assert sum(e.field_sources.get('catalog_review',{}).get('outcome')=='core_confirmed' for e in ConferenceEdition.objects.all())==31; assert ConferenceEdition.objects.filter(verification_status='VERIFIED').count()==1"
+          curl --fail --silent --show-error --header 'Host: ci.example.org' \
+            --header 'X-Forwarded-Proto: https' http://127.0.0.1:8000/app/ > /dev/null
+      - name: Container startup logs
+        if: always()
+        run: docker logs ccse-ci 2>&1 || true

@@ -1,7 +1,12 @@
 from django.urls import path
 from . import platform_api as api
 from . import connection_views
+from . import calendar_views
+from . import discovery_views
 urlpatterns=[
+    path('discovery/',discovery_views.discover),
+    path('calendar/',calendar_views.export_calendar),
+    path('deadlines/export/',calendar_views.export_deadlines),
     path('connections/',connection_views.connections),
     path('scheduled-reports/',connection_views.scheduled_reports),
     path('session/',api.session),path('login/',api.sign_in),path('logout/',api.sign_out),

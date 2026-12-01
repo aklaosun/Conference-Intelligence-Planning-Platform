@@ -19,17 +19,32 @@ class AlertReadState(models.Model):
 
 def alert_feed(user):
     from .models import Deadline, ExtractionCandidate
-    from .planning_models import OutcomeReport
+    from .planning_models import OutcomeReport, ActivityEvent
     today = timezone.localdate()
     horizon = today + timezone.timedelta(days=30)
     items = []
 
     def add(kind, identity, revision, title, message, href, due=None, **extra):
         days = (due - today).days if due else None
+        level = None
+        label = None
+        if kind == 'deadline':
+            if days < 0:
+                level, label = 'overdue', 'Overdue — coordinator follow-up'
+            elif days == 0:
+                level, label = 'final', 'Final alert — due today'
+            elif days == 1:
+                level, label = 'priority', 'Priority alert — due tomorrow'
+            elif days <= 7:
+                level, label = 'advance', f'Advance alert — due in {days} days'
+            else:
+                level, label = 'upcoming', f'Due in {days} days'
+            revision = [revision, level]
         urgency = 'overdue' if days is not None and days < 0 else 'today' if days == 0 else 'soon' if days is not None and days <= 7 else 'upcoming' if due else 'review'
         key = hashlib.sha256(json.dumps([kind, identity, revision], sort_keys=True, default=str).encode()).hexdigest()
         items.append(dict(key=key, kind=kind, title=title, message=message, href=href,
-            due_date=due, days=days, urgency=urgency, **extra))
+            due_date=due, days=days, urgency=urgency,
+            notification_level=level, notification_label=label, **extra))
 
     # Past events stay in history. Unknown event dates never imply a precise event time.
     active_edition = (Q(edition__end_date__gte=today) |
@@ -47,6 +62,16 @@ def alert_feed(user):
         add('follow_up', report.pk, [report.follow_up_date, report.follow_up],
             f'Follow-up · {report.edition}', report.follow_up or 'Review the open follow-up action.',
             f'/plans/{report.edition_id}', report.follow_up_date, timezone='', source_url='')
+
+    changes = ActivityEvent.objects.filter(
+        action='verified_information_changed', edition__isnull=False,
+        created_at__gte=timezone.now()-timezone.timedelta(days=30),
+    ).select_related('edition__conference')
+    for change in changes:
+        add('change', change.pk, change.created_at,
+            f'Verified information changed · {change.edition}', change.description,
+            f'/conference/{change.edition.conference_id}', timezone='',
+            source_url=change.edition.source_url or '')
 
     if can_review(user):
         pending = ExtractionCandidate.objects.filter(status='needs_review')

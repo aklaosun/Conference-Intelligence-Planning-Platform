@@ -1,0 +1,1307 @@
+{
+  "review_id": "cac-primary-review-20261201",
+  "reviewed_at": "2026-12-01T16:13:31.229327+00:00",
+  "reviewer": "Source review prepared for Gavin Williams; not sponsor acceptance",
+  "scope": "Primary-source checks of edition dates and locations plus itemized fees/deadlines. This review does not grant new human verification; existing approval states are preserved. Four entries need clarification.",
+  "records": [
+    {
+      "edition_id": 1,
+      "conference_name": "23rd ACM International Conference on Computing Frontiers (CF'26)",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 8,
+      "expected": {
+        "start_date": "2026-05-19",
+        "end_date": "2026-05-21",
+        "location": "Catania, Italy",
+        "attendance_format": "in_person",
+        "source_url": "https://www.computingfrontiers.org/2026/",
+        "verification_status": "VERIFIED",
+        "information_status": "COMPLETE"
+      },
+      "changes": {
+        "start_date": "2026-05-19",
+        "end_date": "2026-05-21",
+        "location": "Catania, Italy",
+        "source_url": "https://www.computingfrontiers.org/2026/",
+        "verification_status": "VERIFIED",
+        "information_status": "COMPLETE",
+        "attendance_format": "in_person"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location",
+        "attendance_format"
+      ],
+      "source_url": "https://www.computingfrontiers.org/2026/",
+      "note": "Official 2026 dates and in-person attendance confirmed; six previously reviewed EUR registration tiers retained. Late surcharge is a formula, not a newly invented fee.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 2,
+      "conference_name": "QUANTUM TECH",
+      "year": 2027,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 3,
+      "expected": {
+        "start_date": "2027-05-25",
+        "end_date": "2027-05-27",
+        "location": "BOSTON, MS",
+        "attendance_format": "in_person",
+        "source_url": "https://www.alphaevents.com/events-quantumtechus",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2027-05-25",
+        "end_date": "2027-05-26",
+        "location": "Encore Boston Harbor, Everett, Massachusetts, USA",
+        "source_url": "https://www.quantumtechexpo.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.quantumtechexpo.com/",
+      "note": "Organizer now publishes May 25–26, not May 25–27. Boston-area venue is in Massachusetts; original BOSTON, MS is retained in spreadsheet provenance.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 3,
+      "conference_name": "FINCON",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 4,
+      "expected": {
+        "start_date": "2026-09-16",
+        "end_date": "2026-09-18",
+        "location": "PALM SPRINGS, CA",
+        "attendance_format": null,
+        "source_url": "https://finconexpo.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-09-16",
+        "end_date": "2026-09-18",
+        "location": "Palm Springs Convention Center, Palm Springs, California, USA",
+        "source_url": "https://finconexpo.com/schedule/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://finconexpo.com/schedule/",
+      "note": "Archived FC26 schedule confirms all three dates. Homepage now promotes 2027; do not copy that year into this edition.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 4,
+      "conference_name": "ATLANTA CYBERSECURITY CONFERENCE",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 5,
+      "expected": {
+        "start_date": "2026-12-03",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": "in_person",
+        "source_url": "https://www.sharedaudiences.com/events/atlanta-cybersecurity-summit-fall-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "outcome": "needs_clarification",
+      "verified_fields": [],
+      "source_url": "https://cyberriskalliance.swoogo.com/atlanta-fall-2026",
+      "note": "Identity/date conflict: workbook says December 3, 2026, but its linked fall summit resolves to the organizer September 30, 2026 event at Hyatt Regency. A different organizer has a December 3 event. Confirm which event CAC intended before changing identity/date; imported values remain unverified.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 5,
+      "conference_name": "FINTECH SOUTH",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 6,
+      "expected": {
+        "start_date": "2026-08-18",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": "hybrid",
+        "source_url": "https://www.fintechsouth.com/home",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-08-18",
+        "end_date": "2026-08-18",
+        "location": "Truist Park, Atlanta, Georgia, USA",
+        "source_url": "https://members.tagonline.org/calendar/Details/fintech-south-2026-1471552",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION",
+        "attendance_format": null
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://members.tagonline.org/calendar/Details/fintech-south-2026-1471552",
+      "note": "Organizer calendar confirms date and venue. Spreadsheet hybrid format was not independently established and is cleared to unknown.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 6,
+      "conference_name": "LEVEL ZERO OT CYBERSECURITY",
+      "year": 2027,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 7,
+      "expected": {
+        "start_date": "2027-04-28",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": "hybrid",
+        "source_url": "https://levelzeroconference.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2027-04-28",
+        "end_date": "2027-04-30",
+        "location": "Georgia Tech Exhibition Hall, Atlanta, Georgia, USA",
+        "source_url": "https://levelzeroconference.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION",
+        "attendance_format": null
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://levelzeroconference.com/",
+      "note": "Dates cover the main conference. Optional pre-conference activities are April 26–27. Hybrid attendance was not established for the main conference and is cleared to unknown. Ticket page lists a discounted $750 full ticket; currency was not independently established, so no numeric registration record is added.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 7,
+      "conference_name": "IEEE CONFRENCE ON PERVASIVE COMPUTING AND COMMUNICATIONS",
+      "year": 2027,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 9,
+      "expected": {
+        "start_date": "2027-03-08",
+        "end_date": null,
+        "location": "GOA, INDIA",
+        "attendance_format": null,
+        "source_url": "https://percom.org/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2027-03-08",
+        "end_date": "2027-03-12",
+        "location": "Holiday Inn Resort Goa, Mobor Beach, Goa, India",
+        "source_url": "https://percom.org/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION",
+        "attendance_format": "in_person"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location",
+        "attendance_format"
+      ],
+      "source_url": "https://percom.org/",
+      "note": "In-person event confirmed. Eight explicit USD registration tiers and scoped submission/registration deadlines are recorded separately. Student author restrictions apply. Registration portal is not yet linked; listed fees do not guarantee booking availability.",
+      "additional_sources": [
+        "https://percom.org/registration-instructions/",
+        "https://percom.org/dates/",
+        "https://percom.org/call-for-phd-forum-contributions/"
+      ],
+      "display_name": "IEEE International Conference on Pervasive Computing and Communications",
+      "prices": [
+        {
+          "category": "Full member",
+          "rate_type": "early_until_2027-01-24",
+          "amount": "850.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Full non-member",
+          "rate_type": "early_until_2027-01-24",
+          "amount": "1020.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Student member (restrictions apply)",
+          "rate_type": "early_until_2027-01-24",
+          "amount": "595.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Student non-member (restrictions apply)",
+          "rate_type": "early_until_2027-01-24",
+          "amount": "715.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Full member",
+          "rate_type": "late_after_2027-01-24",
+          "amount": "950.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Full non-member",
+          "rate_type": "late_after_2027-01-24",
+          "amount": "1140.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Student member (restrictions apply)",
+          "rate_type": "late_after_2027-01-24",
+          "amount": "665.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        },
+        {
+          "category": "Student non-member (restrictions apply)",
+          "rate_type": "late_after_2027-01-24",
+          "amount": "800.00",
+          "currency": "USD",
+          "source_url": "https://percom.org/registration-instructions/",
+          "evidence": "Published PerCom registration fee table; student restrictions apply; GST included. Reviewed December 1, 2026."
+        }
+      ],
+      "deadlines": [
+        {
+          "type": "work_in_progress_submission",
+          "date": "2026-12-02",
+          "time": "23:59:00",
+          "timezone": "AoE",
+          "source_url": "https://percom.org/dates/"
+        },
+        {
+          "type": "demo_paper_submission",
+          "date": "2026-12-08",
+          "time": null,
+          "timezone": "AoE",
+          "source_url": "https://percom.org/dates/"
+        },
+        {
+          "type": "phd_forum_abstract_submission",
+          "date": "2026-12-07",
+          "time": "23:59:00",
+          "timezone": "AoE",
+          "source_url": "https://percom.org/call-for-phd-forum-contributions/"
+        },
+        {
+          "type": "main_author_registration",
+          "date": "2027-01-17",
+          "time": "23:59:00",
+          "timezone": "AoE",
+          "source_url": "https://percom.org/registration-instructions/"
+        },
+        {
+          "type": "affiliated_author_registration",
+          "date": "2027-01-24",
+          "time": "23:59:00",
+          "timezone": "AoE",
+          "source_url": "https://percom.org/registration-instructions/"
+        },
+        {
+          "type": "early_registration",
+          "date": "2027-01-24",
+          "time": "23:59:00",
+          "timezone": "AoE",
+          "source_url": "https://percom.org/registration-instructions/"
+        }
+      ]
+    },
+    {
+      "edition_id": 8,
+      "conference_name": "ATLANTA CYBERSECURITY SUMMIT",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 10,
+      "expected": {
+        "start_date": "2026-02-06",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": "in_person",
+        "source_url": "https://cyberriskalliance.swoogo.com/atlanta-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-02-06",
+        "end_date": "2026-02-06",
+        "location": "Grand Hyatt Buckhead, Atlanta, Georgia, USA",
+        "source_url": "https://cyberriskalliance.swoogo.com/atlanta-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION",
+        "attendance_format": "in_person"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location",
+        "attendance_format"
+      ],
+      "source_url": "https://cyberriskalliance.swoogo.com/atlanta-2026",
+      "note": "Official winter summit is distinct from the fall summit. Attendance is restricted to eligible active cybersecurity/IT practitioners; verify eligibility before booking.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 9,
+      "conference_name": "USENIX Annual Technical Conference",
+      "year": 2025,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 11,
+      "expected": {
+        "start_date": null,
+        "end_date": null,
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://www.usenix.org/conference/atc25",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "start_date": "2025-07-07",
+        "end_date": "2025-07-09",
+        "location": "Sheraton Boston Hotel, Boston, Massachusetts, USA",
+        "source_url": "https://www.usenix.org/sites/default/files/atc25_cfp_112524.pdf",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.usenix.org/sites/default/files/atc25_cfp_112524.pdf",
+      "note": "Official ATC25 call and event page establish the historical 2025 edition; it must not be relabeled 2026.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 10,
+      "conference_name": "Nuerips 2026 (Conference on Neural Information Processing Systems)",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 12,
+      "expected": {
+        "start_date": null,
+        "end_date": null,
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://neurips.cc/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "outcome": "needs_clarification",
+      "verified_fields": [],
+      "source_url": "https://neurips.cc/Conferences/2026/Dates",
+      "note": "Venue choice required: official Sydney main meeting is December 6–12; Atlanta and Paris satellite meetings are December 9–13. Workbook provides no venue/date. Choose the intended site before entering dates, venue, fees or deadlines. Display spelling corrected.",
+      "additional_sources": [],
+      "display_name": "NeurIPS 2026 (Conference on Neural Information Processing Systems)"
+    },
+    {
+      "edition_id": 11,
+      "conference_name": "ACM/SIGAPP Symposium on Applied Computing",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 13,
+      "expected": {
+        "start_date": "2026-03-23",
+        "end_date": "2026-03-27",
+        "location": "Thessaloniki, Greece",
+        "attendance_format": null,
+        "source_url": "https://www.sigapp.org/sac/sac2026/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-03-23",
+        "end_date": "2026-03-27",
+        "location": "Thessaloniki, Greece",
+        "source_url": "https://www.sigapp.org/sac/sac2026/index.php",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.sigapp.org/sac/sac2026/index.php",
+      "note": "Official 41st SAC dates and city confirmed.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 12,
+      "conference_name": "CASCON",
+      "year": 2025,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 14,
+      "expected": {
+        "start_date": null,
+        "end_date": null,
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://conf.researchr.org/home/cascon-2025",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "start_date": "2025-11-10",
+        "end_date": "2025-11-13",
+        "location": "York University, Keele campus, Toronto, Ontario, Canada",
+        "source_url": "https://conf.researchr.org/home/cascon-2025",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://conf.researchr.org/home/cascon-2025",
+      "note": "Official 2025 event page and program establish a historical edition; not an unknown 2026 event.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 13,
+      "conference_name": "The World Congress in Computer Science, Computer Engineering, & Applied Computing (CSCE)",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 15,
+      "expected": {
+        "start_date": "2026-07-20",
+        "end_date": "2026-07-23",
+        "location": "LAS VEGAS, NV.",
+        "attendance_format": null,
+        "source_url": "http://sam.udmercy.edu/sam26/CSCE.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-07-20",
+        "end_date": "2026-07-23",
+        "location": "Luxor Hotel and Casino, Las Vegas, Nevada, USA",
+        "source_url": "https://www.american-cse.org/csce2026/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.american-cse.org/csce2026/",
+      "note": "Official congress dates confirmed in indexed organizer content; venue confirmed at /csce2026/venue. Original university link failed retrieval during this review.",
+      "additional_sources": [
+        "https://www.american-cse.org/csce2026/venue"
+      ]
+    },
+    {
+      "edition_id": 14,
+      "conference_name": "IEEE SWEBOK Summit",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 16,
+      "expected": {
+        "start_date": "2026-04-02",
+        "end_date": "2026-04-18",
+        "location": "Rio de Jainero, Brazil",
+        "attendance_format": null,
+        "source_url": "https://conf.researchr.org/home/icse-2026/swebok-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-04-18",
+        "end_date": "2026-04-18",
+        "location": "Rio de Janeiro, Brazil",
+        "source_url": "https://conf.researchr.org/home/icse-2026/swebok-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION",
+        "attendance_format": "in_person"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location",
+        "attendance_format"
+      ],
+      "source_url": "https://conf.researchr.org/home/icse-2026/swebok-2026",
+      "note": "One-day in-person summit on April 18. The imported April 2–18 range is incorrect; parent ICSE dates must not replace the workshop date.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 15,
+      "conference_name": "SIAM Conference on Computational Science and Engineering (CSE)",
+      "year": 2027,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 17,
+      "expected": {
+        "start_date": "2027-02-22",
+        "end_date": "2027-02-26",
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://www.siam.org/conferences-events/siam-conferences/cse27/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "start_date": "2027-02-22",
+        "end_date": "2027-02-26",
+        "location": "David L. Lawrence Convention Center, Pittsburgh, Pennsylvania, USA",
+        "source_url": "https://www.siam.org/conferences-events/siam-conferences/cse27/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.siam.org/conferences-events/siam-conferences/cse27/",
+      "note": "Official dates, city and convention center confirmed. Early registration deadline is January 29, 2027; source does not establish its exact cutoff timezone. Registration is opening soon and fees remain unknown.",
+      "additional_sources": [],
+      "deadlines": [
+        {
+          "type": "early_registration",
+          "date": "2027-01-29",
+          "time": null,
+          "timezone": null,
+          "source_url": "https://www.siam.org/conferences-events/siam-conferences/cse27/"
+        }
+      ]
+    },
+    {
+      "edition_id": 16,
+      "conference_name": "AWS re:Invent",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 18,
+      "expected": {
+        "start_date": "2026-11-30",
+        "end_date": "2026-12-04",
+        "location": "LAS VEGAS, NV.",
+        "attendance_format": null,
+        "source_url": "https://reinvent.awsevents.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-11-30",
+        "end_date": "2026-12-04",
+        "location": "Las Vegas, Nevada, USA",
+        "source_url": "https://reinvent.awsevents.com/index.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://reinvent.awsevents.com/index.html",
+      "note": "2026 official event dates and city confirmed. This review does not establish a specific registration category or rate.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 17,
+      "conference_name": "Consumer Technology Association (CES)",
+      "year": 2027,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 19,
+      "expected": {
+        "start_date": "2027-01-06",
+        "end_date": "2027-01-09",
+        "location": "LAS VEGAS, NV.",
+        "attendance_format": null,
+        "source_url": "https://www.ces.tech/attend/registration-notification/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2027-01-06",
+        "end_date": "2027-01-09",
+        "location": "Las Vegas, Nevada, USA",
+        "source_url": "https://www.ces.tech/about-ces/about-ces/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.ces.tech/about-ces/about-ces/",
+      "note": "CTA future-show schedule confirms the 2027 edition; media days and hotel dates are not conference dates.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 18,
+      "conference_name": "AI & Big Data Expo",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 20,
+      "expected": {
+        "start_date": "2026-05-18",
+        "end_date": "2026-05-19",
+        "location": "San Jose, CA,",
+        "attendance_format": null,
+        "source_url": "https://www.ai-expo.net/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-05-18",
+        "end_date": "2026-05-19",
+        "location": "San Jose McEnery Convention Center, San Jose, California, USA",
+        "source_url": "https://www.ai-expo.net/northamerica/collateral/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.ai-expo.net/northamerica/collateral/",
+      "note": "Organizer promotional text explicitly retains 2026 dates even though the page banner now advertises June 2027. The 2027 banner was not applied to this edition.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 19,
+      "conference_name": "Black Hat USA",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 21,
+      "expected": {
+        "start_date": "2026-08-01",
+        "end_date": "2026-08-06",
+        "location": "LAS VEGAS, NV.",
+        "attendance_format": null,
+        "source_url": "https://blackhat.com/upcoming.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-08-01",
+        "end_date": "2026-08-06",
+        "location": "Mandalay Bay Convention Center, Las Vegas, Nevada, USA",
+        "source_url": "https://blackhat.com/us-26/schedule.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://blackhat.com/us-26/schedule.html",
+      "note": "Full event range includes training; Briefings are August 5–6. Venue is confirmed on the official us-26 travel page. Select a pass by activity; do not treat every day as Briefings.",
+      "additional_sources": [
+        "https://blackhat.com/us-26/travel.html"
+      ]
+    },
+    {
+      "edition_id": 20,
+      "conference_name": "Google Cloud Next",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 22,
+      "expected": {
+        "start_date": "2026-04-22",
+        "end_date": "2026-04-24",
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://www.googlecloudevents.com/next-vegas",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "start_date": "2026-04-22",
+        "end_date": "2026-04-24",
+        "location": "Las Vegas, Nevada, USA",
+        "source_url": "https://cloud.google.com/blog/topics/google-cloud-next/registration-is-open-for-google-cloud-next",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://cloud.google.com/blog/topics/google-cloud-next/registration-is-open-for-google-cloud-next",
+      "note": "Official Google announcement confirms the 2026 dates and city; missing location supplied from that source.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 21,
+      "conference_name": "Venture Atlanta",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 23,
+      "expected": {
+        "start_date": "2026-10-14",
+        "end_date": "2026-10-15",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.ventureatlanta.org/event-overview/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-10-14",
+        "end_date": "2026-10-15",
+        "location": "Woodruff Arts Center, Atlanta, Georgia, USA",
+        "source_url": "https://www.ventureatlanta.org/opening-doors-to-opportunity-at-venture-atlanta-2026-a-recap/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.ventureatlanta.org/opening-doors-to-opportunity-at-venture-atlanta-2026-a-recap/",
+      "note": "Organizer recap confirms dates and venue; ancillary October 13 events are outside the two-day main conference.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 22,
+      "conference_name": "Atlanta Tech Week",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 24,
+      "expected": {
+        "start_date": "2026-08-09",
+        "end_date": "2026-08-14",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.atl.tech/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-08-09",
+        "end_date": "2026-08-14",
+        "location": "Atlanta, Georgia, USA",
+        "source_url": "https://linktr.ee/atlantatechweek",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://linktr.ee/atlantatechweek",
+      "note": "Organizer official Linktree retains the 2026 citywide program. Current homepage promotes August 2027. Events have different venues; no single venue is invented.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 23,
+      "conference_name": "Atlanta Technology Professionals (ATP)",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 25,
+      "expected": {
+        "start_date": null,
+        "end_date": null,
+        "location": null,
+        "attendance_format": null,
+        "source_url": "https://atpconnect.org/atlanta-events/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "outcome": "needs_clarification",
+      "verified_fields": [],
+      "source_url": "https://atpconnect.org/atlanta-events/",
+      "note": "This is a recurring professional organization event directory, not one identified conference. Do not assign its next holiday-party date to this generic edition. Select a specific ATP event before planning.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 24,
+      "conference_name": "Career, Research, and Innovation Development Conference",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 26,
+      "expected": {
+        "start_date": "2026-01-29",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://calendar.gatech.edu/event/2026/01/29/career-research-and-innovation-development-conference-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-01-29",
+        "end_date": "2026-01-29",
+        "location": "Georgia Tech Exhibition Hall, Atlanta, Georgia, USA",
+        "source_url": "https://calendar.gatech.edu/event/2026/01/29/career-research-and-innovation-development-conference-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://calendar.gatech.edu/event/2026/01/29/career-research-and-innovation-development-conference-2026",
+      "note": "Official campus calendar confirms the January 29 in-person event at Exhibition Hall. Separate online poster activity is not merged into its date range.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 25,
+      "conference_name": "ITS World Congress (when in Atlanta)",
+      "year": 2028,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 27,
+      "expected": {
+        "start_date": "2028-10-08",
+        "end_date": "2028-10-12",
+        "location": "ORLANDO, FL",
+        "attendance_format": null,
+        "source_url": "https://www.itsamericaevents.com/world-congress/en-us.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2028-10-08",
+        "end_date": "2028-10-12",
+        "location": "Orange County Convention Center, Orlando, Florida, USA",
+        "source_url": "https://www.itsamericaevents.com/world-congress/en-us.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.itsamericaevents.com/world-congress/en-us.html",
+      "note": "Official 2028 event is in Orlando. The spreadsheet label when in Atlanta is misleading for this edition; series display name is corrected without changing historical provenance.",
+      "additional_sources": [],
+      "display_name": "ITS World Congress"
+    },
+    {
+      "edition_id": 26,
+      "conference_name": "Masters Conference",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 28,
+      "expected": {
+        "start_date": "2026-12-02",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.masterslegalconference.com/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "outcome": "needs_clarification",
+      "verified_fields": [],
+      "source_url": "https://masterslegalconference.com/",
+      "note": "Atlanta December 2–3 appears in secondary directories, but the official homepage currently establishes an April 16 Chicago event, not the Atlanta event. Keep imported December 2 unverified; confirm directly with organizer before booking.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 27,
+      "conference_name": "Sustainablity Showcase",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 29,
+      "expected": {
+        "start_date": "2026-02-09",
+        "end_date": "2026-02-10",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://sustainablesystems.gatech.edu/engagement/showcase",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-02-09",
+        "end_date": "2026-02-10",
+        "location": "Price Gilbert Scholars Event Theater, Atlanta, Georgia, USA",
+        "source_url": "https://sustain.gatech.edu/calendar_event/sustainability-showcase/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://sustain.gatech.edu/calendar_event/sustainability-showcase/",
+      "note": "Both event days confirmed on the official Georgia Tech sustainability calendar; spelling corrected in display name.",
+      "additional_sources": [],
+      "display_name": "Sustainability Showcase"
+    },
+    {
+      "edition_id": 28,
+      "conference_name": "Functional Neuroimaging Frontiers Symposium",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 30,
+      "expected": {
+        "start_date": "2026-02-05",
+        "end_date": "2026-02-06",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://neuro.gatech.edu/functional-neuroimaging-frontiers-symposium",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-02-05",
+        "end_date": "2026-02-06",
+        "location": "Knowles Conference Center, GSU College of Law, Atlanta, Georgia, USA",
+        "source_url": "https://neuro.gatech.edu/functional-neuroimaging-frontiers-symposium",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://neuro.gatech.edu/functional-neuroimaging-frontiers-symposium",
+      "note": "Official symposium page confirms dates and the Georgia State venue, despite Georgia Tech hosting the webpage.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 29,
+      "conference_name": "Southeastern Energy Conference",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 31,
+      "expected": {
+        "start_date": "2026-02-18",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://energyexpo.gatech.edu/",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-02-18",
+        "end_date": "2026-02-18",
+        "location": "Atrium, Klaus Advanced Computing Building, Atlanta, Georgia, USA",
+        "source_url": "https://calendar.gatech.edu/event/2026/02/18/2026-southeastern-energy-conference",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://calendar.gatech.edu/event/2026/02/18/2026-southeastern-energy-conference",
+      "note": "Archived 2026 campus listing confirms date and venue. Current event homepage promotes March 4, 2027 and is not evidence of a changed 2026 date.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 30,
+      "conference_name": "Healthcare Diagnostics Launchpad",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 32,
+      "expected": {
+        "start_date": "2026-03-05",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.eventbrite.com/e/healthcare-diagnostics-launchpad-atlanta-innovation-showcase-tickets-1899811349889?aff=ebdssbdestsearch",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-03-05",
+        "end_date": "2026-03-05",
+        "location": "Science Square Labs, Atlanta, Georgia, USA",
+        "source_url": "https://www.eventbrite.com/e/healthcare-diagnostics-launchpad-atlanta-innovation-showcase-tickets-1899811349889",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.eventbrite.com/e/healthcare-diagnostics-launchpad-atlanta-innovation-showcase-tickets-1899811349889",
+      "note": "Organizer ticket listing and Georgia Tech calendar establish the March 5 event at Science Square Labs; pricing was not established in this review.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 31,
+      "conference_name": "Marketing Innovation Conference",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 33,
+      "expected": {
+        "start_date": null,
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.scheller.gatech.edu/events/2026/marketing-innovation-conference.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "changes": {
+        "start_date": "2026-02-27",
+        "end_date": "2026-02-27",
+        "location": "Scheller College of Business, Atlanta, Georgia, USA",
+        "source_url": "https://www.scheller.gatech.edu/events/2026/marketing-innovation-conference.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.scheller.gatech.edu/events/2026/marketing-innovation-conference.html",
+      "note": "Official ninth annual conference listing and announcement confirm February 27, 2026 at Scheller; missing date supplied.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 32,
+      "conference_name": "AI & Future of Finance Conference",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 34,
+      "expected": {
+        "start_date": "2026-03-19",
+        "end_date": "2026-03-20",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.scheller.gatech.edu/events/ai-future-of-finance-conference/index.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-03-19",
+        "end_date": "2026-03-20",
+        "location": "Atlanta, Georgia, USA",
+        "source_url": "https://www.scheller.gatech.edu/news/2026/tech-talks-business-adena-friedman-sridhar-ramaswamy.html",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.scheller.gatech.edu/news/2026/tech-talks-business-adena-friedman-sridhar-ramaswamy.html",
+      "note": "Official retrospective confirms 2026 dates. Current general conference page advertises March 22–23, 2027; that later edition is not substituted.",
+      "additional_sources": []
+    },
+    {
+      "edition_id": 33,
+      "conference_name": "Protective Relaying Conderence",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 35,
+      "expected": {
+        "start_date": "2026-04-12",
+        "end_date": "2026-04-17",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://pe.gatech.edu/protective-relaying-conference",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-04-15",
+        "end_date": "2026-04-17",
+        "location": "Georgia Tech Hotel and Conference Center, Atlanta, Georgia, USA",
+        "source_url": "https://pe.gatech.edu/sites/default/files/prc-agenda.pdf",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://pe.gatech.edu/sites/default/files/prc-agenda.pdf",
+      "note": "Official 79th annual conference agenda confirms April 15–17, 2026. Imported April 12–17 is the hotel block, not the conference. Original typo corrected.",
+      "additional_sources": [],
+      "display_name": "Protective Relaying Conference"
+    },
+    {
+      "edition_id": 34,
+      "conference_name": "Atlanta AI Conference for Leaders",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 36,
+      "expected": {
+        "start_date": "2026-04-20",
+        "end_date": "2026-04-22",
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://www.joinaiweek.com/atlanta",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-04-20",
+        "end_date": "2026-04-22",
+        "location": "Atlanta Tech Village, Buckhead, Atlanta, Georgia, USA",
+        "source_url": "https://www.joinaiweek.com/news/top-ai-conferences-to-attend-in-atlanta-2026",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://www.joinaiweek.com/news/top-ai-conferences-to-attend-in-atlanta-2026",
+      "note": "Organizer 2026 conference guide confirms all three days and venue. Current Atlanta site advertises 2027; that year is not substituted.",
+      "additional_sources": [
+        "https://www.joinaiweek.com/community-events/atlanta-startup-showcase",
+        "https://www.joinaiweek.com/community-events/atlanta-ai-week-women-in-ai-tech-breakfast"
+      ]
+    },
+    {
+      "edition_id": 35,
+      "conference_name": "Networking & Ecosystem Spotlight presented by TAG Data Science & AI Society",
+      "year": 2026,
+      "workbook_sha256": "fde28d0b17d5d8e8cb1184e6099641c0abd639b1a6649d5a03d94fdf3c6c30cf",
+      "sheet": "Sheet1",
+      "row": 37,
+      "expected": {
+        "start_date": "2026-07-01",
+        "end_date": null,
+        "location": "ATLANTA, GA.",
+        "attendance_format": null,
+        "source_url": "https://members.tagonline.org/calendar/Details/welcome-to-the-atl-ai-community-networking-ecosystem-spotlight-presented-by-tag-data-science-ai-society-1755285?sourceTypeId=Hub",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "NEEDS_VERIFICATION"
+      },
+      "changes": {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-01",
+        "location": "Atlanta, Georgia, USA",
+        "source_url": "https://members.tagonline.org/calendar/Details/welcome-to-the-atl-ai-community-networking-ecosystem-spotlight-presented-by-tag-data-science-ai-society-1755285",
+        "verification_status": "NEEDS_REVIEW",
+        "information_status": "PARTIAL_INFORMATION"
+      },
+      "outcome": "core_confirmed",
+      "verified_fields": [
+        "start_date",
+        "end_date",
+        "location"
+      ],
+      "source_url": "https://members.tagonline.org/calendar/Details/welcome-to-the-atl-ai-community-networking-ecosystem-spotlight-presented-by-tag-data-science-ai-society-1755285",
+      "note": "Organizer calendar confirms July 1, 2026. Exact source timezone wording is retained rather than correcting its inconsistent GMT offset by inference.",
+      "additional_sources": []
+    }
+  ]
+}

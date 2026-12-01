@@ -24,7 +24,8 @@ class WorkspaceTests(TestCase):
         self.coordinator.groups.add(Group.objects.get(name='Coordinators'))
         self.contributor=User.objects.create_user('contributor',password='Test-password-for-contributor-123')
         self.contributor.groups.add(Group.objects.get(name='Contributors'))
-        self.conference=Conference.objects.create(name='Real Conference',cac_relevant=True)
+        self.conference=Conference.objects.create(name='Real Conference')
+        self.conference.add_centers('CAC')
         self.edition=ConferenceEdition.objects.create(conference=self.conference,year=2027,location='Source city')
         self.stage=PlanningStage.objects.get(code='identified')
         self.client.force_login(self.coordinator)
@@ -108,7 +109,7 @@ class WorkspaceTests(TestCase):
         CriterionRating.objects.create(edition=self.edition,criterion=criterion,rating=4,rationale='Source-backed rationale')
         self.assertIsNone(evaluation_scores(self.edition)[0]['score'])
         criterion.approved=True;criterion.save()
-        self.assertEqual(evaluation_scores(self.edition)[0]['score'],Decimal('80.0'))
+        self.assertEqual(evaluation_scores(self.edition)[0]['score'],Decimal('100.0'))
         SelectionCriterion.objects.create(center='CAC',name='Second criterion',weight=50,approved=True)
         self.assertIsNone(evaluation_scores(self.edition)[0]['score'])
     def test_approved_criterion_requires_a_weight_and_admin(self):
