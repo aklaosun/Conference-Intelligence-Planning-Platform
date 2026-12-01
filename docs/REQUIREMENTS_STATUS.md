@@ -17,7 +17,7 @@ Updated December 1, 2026, against Project Plan P26 T1 and the supplied Criteria 
 
 ## Verification
 
-On December 1, the integrated branch passed 261 Django tests on isolated SQLite, TypeScript checking, and the production frontend build. Tests cover access rules, extraction/review, data preservation, workflow, exports, alert stages, scoring bounds, discovery limits and calendar ownership. CI additionally runs PostgreSQL regression tests and builds/starts the Linux deployment container; those checks must pass before deploying this branch. Local checks alone do not prove hosted acceptance.
+On December 1, the integrated branch passed 261 Django tests on isolated SQLite, TypeScript checking, and the production frontend build. Tests cover access rules, extraction/review, data preservation, workflow, exports, alert stages, scoring bounds, discovery limits and calendar ownership. GitHub Actions runs 46675921689 and 46675993645 also passed PostgreSQL regression tests, the Linux Docker build, container startup, real-catalog seeding, and repeatable initialization. The browser walkthrough confirmed sign-in, 35 real catalog records, configured criteria, calendar filter links, and official-page discovery into the research workflow. The browser download check stalled; calendar response content and access are covered by automated tests. These checks do not substitute for deployment and sponsor acceptance.
 
 ## Final handoff and acceptance
 
