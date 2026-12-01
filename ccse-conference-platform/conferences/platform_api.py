@@ -173,7 +173,7 @@ def edition_data(e):
         'start_date':e.start_date,'end_date':e.end_date,'location':e.location,'format':e.attendance_format,
         'information_status':e.get_information_status_display(),'verification_status':e.get_verification_status_display(),
         'source_url':e.source_url,'last_verified_at':e.last_verified_at,'deadlines':deadlines,'prices':prices,
-        'legacy_sources':e.field_sources.get('legacy_imports',[]),'planning_status':plan.stage.name if plan else 'Not planned'}
+        'catalog_review':e.field_sources.get('catalog_review'),'legacy_sources':e.field_sources.get('legacy_imports',[]),'planning_status':plan.stage.name if plan else 'Not planned'}
 def conference_data(c):
     return {'id':c.pk,'name':c.name,'organizer':c.organizer,'website':c.website,'themes':c.theme_names,
         'audience':c.target_audience,'centers':c.center_codes,

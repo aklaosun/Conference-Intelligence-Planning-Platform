@@ -94,7 +94,8 @@ jobs:
       - name: Check seeded data and repeatable initialization
         run: |
           docker exec ccse-ci python manage.py initialize_shared
-          docker exec ccse-ci python manage.py shell -c "from conferences.models import Conference,Center; from django.contrib.auth.models import User; assert Conference.objects.count()==35; assert Conference.objects.filter(centers__code='CAC').count()==35; assert User.objects.filter(is_superuser=True,is_active=True).count()==1; assert Center.objects.count()==3"
+          docker exec ccse-ci python manage.py apply_catalog_review
+          docker exec ccse-ci python manage.py shell -c "from conferences.models import Conference,Center; from django.contrib.auth.models import User; assert Conference.objects.count()==35; assert Conference.objects.filter(centers__code='CAC').count()==35; assert User.objects.filter(is_superuser=True,is_active=True).count()==1; assert Center.objects.count()==3; from conferences.models import ConferenceEdition; assert sum(e.field_sources.get('catalog_review',{}).get('outcome')=='core_confirmed' for e in ConferenceEdition.objects.all())==31; assert ConferenceEdition.objects.filter(verification_status='VERIFIED').count()==1"
           curl --fail --silent --show-error --header 'Host: ci.example.org' \
             --header 'X-Forwarded-Proto: https' http://127.0.0.1:8000/app/ > /dev/null
       - name: Container startup logs

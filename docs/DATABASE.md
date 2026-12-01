@@ -1,7 +1,7 @@
 # Database guide
 
 Schema, data dictionary, migrations, backup/restore, and PostgreSQL validation for the
-CCSE Conference Intelligence and Planning Platform. Last updated November 2, 2026.
+CCSE Conference Intelligence and Planning Platform. Updated December 1, 2026.
 
 All tables belong to the Django app `conferences`, so every table name starts with
 `conferences_`. The team database is PostgreSQL. The local demo scripts and the desktop app use
@@ -414,3 +414,7 @@ Run on November 2, 2026 against **PostgreSQL 16.15** with Django 5.2.18 (the ver
 | `pg_dump` backup → `pg_restore` into a new database | Row counts match in all 30 tables; app runs; yearly history intact |
 | Accidental delete of all theme links → `pg_restore --clean` | All 33 links back |
 | Full test suite | 197 tests pass on PostgreSQL 16, PostgreSQL 18 (Windows) and SQLite |
+
+## December 1 integration and source review
+
+Migration 0008 joins the web-account and normalization branches. Migration 0009 translates old 1–5 evaluation ratings to 0–4. The dated catalog review uses existing JSON provenance and adds no schema migration: previous scalar values and original workbook cells remain available, later user edits are preserved, and new human approval is not granted automatically. See DATA_REVIEW.md and OPERATIONS.md. The production database is Neon PostgreSQL 18; CI tests PostgreSQL 17 and Linux Docker startup. The earlier November validation records above are historical.

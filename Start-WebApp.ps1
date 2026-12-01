@@ -12,6 +12,8 @@ try {
     if($LASTEXITCODE -ne 0){throw 'Web workspace setup failed.'}
     & $python $manage configure_selection_framework
     if($LASTEXITCODE -ne 0){throw 'Selection framework setup failed.'}
+    & $python $manage apply_catalog_review
+    if($LASTEXITCODE -ne 0){throw 'Catalog source review failed.'}
     Write-Host "Open http://127.0.0.1:$Port/app/"
     Write-Host 'Initial administrator login: .web-data/admin-login.json. Keep it private.'
     Write-Host 'Use My account to change your password and People & access to invite users.'

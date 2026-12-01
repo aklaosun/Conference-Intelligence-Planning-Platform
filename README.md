@@ -33,6 +33,10 @@ Workspace administrators do not automatically receive Django system-admin access
 
 KSU gold uses `#FFC629` with black, following the university's [color guidelines](https://campus.kennesaw.edu/offices-services/stratcomm/branding/logo-color-guidelines/color-guidelines.php). Additional palettes are user appearance preferences. The embedded evidence review and legacy edit forms inherit the active theme.
 
+## Handoff and data review
+
+Start with [User, administrator and hosting handoff](docs/OPERATIONS.md), [requirements status](docs/REQUIREMENTS_STATUS.md) and the [database/schema guide](docs/DATABASE.md). The [December 1 data review](docs/DATA_REVIEW.md) covers all 35 CAC workbook rows: 31 have primary-source support for dates/location and four need clarification. The dated manifest preserves original values and subsequent staff edits; it does not automatically grant new human verification. Conference profiles display the review scope and source notes. Public source data is separate from private accounts, databases and presentation scripts.
+
 ## Selection, alerts, and calendars
 
 The supplied Criteria and Functional Requirements document defines six weighted categories (30%, 15%, 20%, 15%, 10%, 10%) and ratings from **0 to 4**. `configure_selection_framework` installs this framework for CAC and CDSA when a center has no existing criteria; existing configurations are preserved for administrator review. Approval follows Jacob's November 2 confirmation of Robin's decisions. Scores require all active, approved criteria to be rated. Migration 0009 maps existing 1–5 ratings to 0–4 by subtracting one.
