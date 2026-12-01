@@ -85,7 +85,7 @@ class SelectionCriterion(models.Model):
 class CriterionRating(models.Model):
     edition=models.ForeignKey('ConferenceEdition',on_delete=models.CASCADE,related_name='ratings')
     criterion=models.ForeignKey(SelectionCriterion,on_delete=models.PROTECT)
-    rating=models.PositiveSmallIntegerField(validators=[MinValueValidator(1),MaxValueValidator(5)])
+    rating=models.PositiveSmallIntegerField(validators=[MinValueValidator(0),MaxValueValidator(4)])
     rationale=models.TextField()
     source_url=models.URLField(blank=True)
     updated_by=models.ForeignKey(settings.AUTH_USER_MODEL,on_delete=models.SET_NULL,null=True,related_name='+')
@@ -107,7 +107,7 @@ def evaluation_scores(edition,criteria=None):
         if complete:
             denominator=sum(c.weight for c in group)
             if denominator>0:
-                score=(sum(c.weight*Decimal(ratings[c.pk].rating)/5 for c in group)*100/denominator).quantize(Decimal('.1'))
+                score=(sum(c.weight*Decimal(ratings[c.pk].rating)/4 for c in group)*100/denominator).quantize(Decimal('.1'))
         rows.append({'center':center,'score':score,'criteria_ready':ready,'missing':sum(c.pk not in ratings for c in group),'count':len(group)})
     return rows
 

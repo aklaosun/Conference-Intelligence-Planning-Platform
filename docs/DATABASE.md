@@ -263,7 +263,7 @@ until it is approved.
 | `conferences_budgetline` | Itemized estimated and actual costs. Missing amounts stay null instead of 0. | `plan_id` FK, `category` (registration/travel/lodging/other), `currency`, `estimated`, `actual`, `active` |
 | `conferences_outcomereport` | What came out of attending one edition. | `edition_id` FK UK, `summary`, `attendees`, `contacts`, `partnerships`, `follow_up`, `follow_up_date`, `follow_up_completed` |
 | `conferences_selectioncriterion` | Evaluation criteria per center, with sponsor-approved weights. | `center` (CAC/CDSA/CCSE), `name` (unique per center), `weight`, `approved`, `active` |
-| `conferences_criterionrating` | A 1–5 rating of one edition on one criterion. | `edition_id` FK, `criterion_id` FK (pair unique), `rating`, `rationale` |
+| `conferences_criterionrating` | A 0–4 rating of one edition on one criterion. | `edition_id` FK, `criterion_id` FK (pair unique), `rating`, `rationale` |
 | `conferences_activityevent` | Activity feed. | `user_id` FK, `action`, `edition_id` FK, `description`, `created_at` |
 | `conferences_reportsubscription` | Who gets the weekly report and on which weekday. | `email` UK, `weekday` (0 = Monday), `enabled` |
 | `conferences_reportdelivery` | One row per report sent, so a week is never sent twice. | `subscription_id` FK, `period` (pair unique), `sent_at` |

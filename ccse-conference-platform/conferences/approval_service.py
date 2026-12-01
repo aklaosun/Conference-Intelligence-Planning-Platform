@@ -82,6 +82,8 @@ def approve_candidate(candidate, edited_fields=None, reviewer="", *, decision=No
             conference.set_themes(reviewed_themes)
         edition, created = ConferenceEdition.objects.get_or_create(conference=conference,year=values["year"])
         edition = ConferenceEdition.objects.select_for_update().get(pk=edition.pk)
+        from .change_service import edition_snapshot, record_verified_change
+        before = edition_snapshot(edition) if not created else None
         for name in EDITION_FIELDS:
             new = values.get(name)
             if name in explicit or new is not None:
@@ -117,6 +119,7 @@ def approve_candidate(candidate, edited_fields=None, reviewer="", *, decision=No
                     setattr(existing,name,value)
                 existing.is_active = True
                 existing.save()
+        record_verified_change(edition, before)
         approved = copy.deepcopy(payload)
         approved["fields"] = {name:{**(payload.get("fields",{}).get(name) or {}),"value":json_ready(value),
                                    "reviewer_corrected":name in explicit} for name,value in values.items()}

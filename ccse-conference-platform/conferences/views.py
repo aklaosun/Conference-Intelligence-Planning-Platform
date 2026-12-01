@@ -80,6 +80,8 @@ def filtered_conferences(params):
             conferences = conferences.filter(centers__code="CDSA")
         elif center == "both":
             conferences = conferences.filter(centers__code="CAC").filter(centers__code="CDSA")
+        elif center == "ccse":
+            conferences = conferences.filter(centers__code="CCSE")
 
         edition_filter = Q()
         if data["year"]:
@@ -152,6 +154,8 @@ def conference_edit(request, pk):
 
 
 def _edition_form_page(request, conference, edition=None):
+    from .change_service import edition_snapshot, record_verified_change
+    before = edition_snapshot(edition)
     data = request.POST or None
     form = EditionForm(data, instance=edition)
     deadline_formset = DeadlineFormSet(data, instance=edition, prefix="deadlines")
@@ -167,6 +171,7 @@ def _edition_form_page(request, conference, edition=None):
                 price_formset.instance = saved
                 deadline_formset.save()
                 price_formset.save()
+                record_verified_change(saved, before, user=request.user)
             messages.success(request, f"Saved {saved}.")
             return redirect("conferences:conference_detail", pk=conference.pk)
 

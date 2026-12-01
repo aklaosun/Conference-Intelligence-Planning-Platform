@@ -109,7 +109,7 @@ class WorkspaceTests(TestCase):
         CriterionRating.objects.create(edition=self.edition,criterion=criterion,rating=4,rationale='Source-backed rationale')
         self.assertIsNone(evaluation_scores(self.edition)[0]['score'])
         criterion.approved=True;criterion.save()
-        self.assertEqual(evaluation_scores(self.edition)[0]['score'],Decimal('80.0'))
+        self.assertEqual(evaluation_scores(self.edition)[0]['score'],Decimal('100.0'))
         SelectionCriterion.objects.create(center='CAC',name='Second criterion',weight=50,approved=True)
         self.assertIsNone(evaluation_scores(self.edition)[0]['score'])
     def test_approved_criterion_requires_a_weight_and_admin(self):

@@ -117,7 +117,7 @@ PriceFormSet = inlineformset_factory(
 
 
 class ConferenceSearchForm(BootstrapMixin, forms.Form):
-    CENTER_CHOICES = [("", "Any center"), ("cac", "CAC"), ("cdsa", "CDSA"), ("both", "CAC and CDSA")]
+    CENTER_CHOICES = [("", "Any center"), ("cac", "CAC"), ("cdsa", "CDSA"), ("both", "CAC and CDSA"), ("ccse", "CCSE-wide")]
 
     q = forms.CharField(required=False, label="Search")
     center = forms.ChoiceField(required=False, choices=CENTER_CHOICES)
